@@ -1,0 +1,3 @@
+SHELL=/bin/bash
+HOME=/home/shanzaanum7-hub
+USER=shanzaanum7-hub
